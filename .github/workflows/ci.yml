@@ -20,7 +20,7 @@ on:
   # pull_request:
   #   branches: [ "main" ]
   schedule:
-    - cron: "27 21 */2 * *"
+    - cron: "1 19 */2 * *"
 
 jobs:
   build:
